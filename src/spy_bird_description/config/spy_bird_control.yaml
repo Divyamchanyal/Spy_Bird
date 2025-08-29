@@ -1,0 +1,23 @@
+joint_state_controller:
+  type: joint_state_controller/JointStateController
+  publish_rate: 50
+
+left_wing_effort:
+  type: effort_controllers/JointEffortController
+  joint: left_wing_joint
+  pid: {p: 120.0, i: 0.1, d: 8.0, i_clamp: 2.0}
+
+right_wing_effort:
+  type: effort_controllers/JointEffortController
+  joint: right_wing_joint
+  pid: {p: 120.0, i: 0.1, d: 8.0, i_clamp: 2.0}
+
+tail_pitch_effort:
+  type: effort_controllers/JointEffortController
+  joint: tail_pitch_joint
+  pid: {p: 60.0, i: 0.05, d: 4.0, i_clamp: 1.0}
+
+tail_yaw_effort:
+  type: effort_controllers/JointEffortController
+  joint: tail_yaw_joint
+  pid: {p: 60.0, i: 0.05, d: 4.0, i_clamp: 1.0}

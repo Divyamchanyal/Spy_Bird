@@ -1,0 +1,8 @@
+prefix=/home/divyam/spy_bird_ws/devel
+
+Name: spy_bird_control
+Description: Description of spy_bird_control
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

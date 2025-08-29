@@ -1,0 +1,16 @@
+<launch>
+  <!-- Load URDF into parameter server -->
+  <param name="robot_description" textfile="$(find spy_bird_description)/urdf/spy_bird.urdf" />
+
+  <!-- Spawn robot in Gazebo -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="paused" value="false"/>
+    <arg name="use_sim_time" value="true"/>
+    <arg name="gui" value="true"/>
+    <arg name="headless" value="false"/>
+  </include>
+
+  <node name="spawn_spy_bird" pkg="gazebo_ros" type="spawn_model"
+        args="-param robot_description -urdf -model spy_bird"
+        respawn="false" output="screen"/>
+</launch>
